@@ -1,6 +1,6 @@
 # Caesar Cipher Script
 
-A simple Python implementation of the Caesar Cipher for learning core cryptography concepts in INT306.
+A simple Python implementation of the Caesar Cipher for learning core cryptography concepts.
 
 This project supports:
 - Encryption
@@ -22,7 +22,7 @@ This script demonstrates how modular arithmetic is used in classical cryptograph
 
 ## File Structure
 
-- ceaser.py: Main Python script containing cipher logic and interactive user input.
+- ceasar.py: Main Python script containing cipher logic and interactive user input.
 
 ## Requirements
 
@@ -34,7 +34,7 @@ This script demonstrates how modular arithmetic is used in classical cryptograph
 2. Run:
 
 ```bash
-python ceaser.py
+python ceasar.py
 ```
 
 3. Enter the requested inputs:
@@ -68,17 +68,16 @@ Result: HELLO
 - Applies shift using modulo 26
 5. Keeps non-alphabetic characters unchanged.
 
-## Notes
-
-- The filename uses "ceasar" for consistency with your existing project name.
-- Standard spelling is "Caesar Cipher".
-
 ## Educational Context
 
 This project is useful for:
 - Introductory cryptography practice
 - Understanding substitution ciphers
 - Learning Python string and character manipulation
+
+## Credits
+
+This project was completed as part of my coursework with International Cybersecurity and Digital Forensics Academy(ICDFA) Ethical Hacking and Digital Forensics Internship.
 
 ## License
 
